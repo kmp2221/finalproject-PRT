@@ -16,7 +16,7 @@ COLOURS        = {"BLUE": "#2F6FB0", "ORANGE": "#E08A3C"}
 ITI_CHOICES    = [0.5, 0.75, 1.0, 1.25]
 
 BASE_DIR = Path(__file__).resolve().parent
-DATA_DIR = BASE_DIR / "data"
+DATA_DIR = BASE_DIR / "finalproject_data"
 CONDITIONS_FILE = DATA_DIR / "finalproject_conditions.csv"
 ALL_DATA_FILE = DATA_DIR / "finalproject_PRT_all_participants.csv"
 
