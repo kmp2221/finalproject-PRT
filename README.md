@@ -38,7 +38,7 @@ python -m pip install -r requirements.txt
 ## How to Run the Task
 ```bash
 python run_prt_task.py
-Enter participant ID, session number, and experimental condition
+Enter participant ID, session number, and experimental condition and press 'OK' to continue or 'cancel' to quit
 ```
 
 
