@@ -28,17 +28,18 @@ Each trial shows a fixation cross (`+`) for a pseudo-random inter-trial interval
 
 ## Installation
 
-Use Python 3.10 or later with `pandas`, `matplotlib`, and `psychopy`. Install the packages listed in `requirements.txt`:
+Use Python 3.10 or later with `pandas`, `matplotlib`, and `psychopy`. Install the packages listed in `requirements.txt`
 
 ```bash
 python -m venv .venv
 source .venv/bin/activate
 python -m pip install -r requirements.txt
-
+```
 ## How to Run the Task
 ```bash
 python run_prt_task.py
 Enter participant id, session number, and experime<img width="988" height="599" alt="Screenshot 2026-12-18 at 7 46 19 PM" src="https://github.com/user-attachments/assets/51364b0b-53fc-47fa-805b-4fcfdd07da5a" />
+```
 
 ## Data Columns
 Column | Meaning
@@ -59,6 +60,7 @@ Column | Meaning
 After collecting multiple trials of data for each experimental condition run:
 ```bash
 python analyze_prt.py
+```
 This script reads the saved csv file of all the participant data from the `nonpractice` blocks. It saves this as a new csv file called `cleaned_PRT` under the data/results folders. It then generates a summary csv also in the `results` folder called `condition_summary.csv`. This shows descriptive statistics for the cleaned data such as `mean`, `standard deviation (sd)`, and `standard error (se)`. It then generates two figures also in the results folder: `mean_rt.png` and `histogram_rt.png`
 
 # Results
