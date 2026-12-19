@@ -1,14 +1,14 @@
 # Probabilistic Reversal Learning Task (PRT)
 
-This is a short PsychoPy task that measures probabilistic reversal learning using two colored cards (**BLUE** and **ORANGE**). The cards have different liklihood of producing a reward, and switch after 5 trials. Participants are instructed to choose a card and recieve feedback on whether that card was the reward producing card or not. Points are totaled over 10 trials and feedback is given after each choice as well as at the end of the task. The task begins with a practice block (`practice`), followed by a main experimental block (`nonpractice`). Trial responses are aded to an aggregate CSV file. Then, data is loaded into another python file for analysis. The analysis script cleans the reaction times not including the trails in the practice block, computes a condition summary table, and generates two figures comparing the experimental conditions (SUD and control). 
+This is a short PsychoPy task that measures probabilistic reversal learning using two colored cards (**BLUE** and **ORANGE**). The cards have different likelihoods of producing a reward and switch after 5 trials. Participants are instructed to choose a card and receive feedback on whether that card was the reward-producing card or not. Points are totaled over 10 trials and feedback is given after each choice as well as at the end of the task. The task begins with a practice block (`practice`), followed by a main experimental block (`nonpractice`). Trial responses are added to an aggregate CSV file. Then, data is loaded into another python file for analysis. The analysis script cleans the reaction times not including the trials in the practice block, computes a condition summary table, and generates two figures comparing the experimental conditions (SUD and control). 
 
 ## Background
 
-Probabilistic reversal learning tasks measure how participants adapt to rewarded stimuli and update choices after the rewarded stimuli switch with the unrewarded stimuli. This task compares two experimental conditions — Substance Use Disorder (SUD) participants and controls. Research on individuals with SUDs show less cognitive flexibility and deficits in working memory (Regier et al., 2024). Additionally, SUDs are correlated with higher impulsivity (Kozack et al., 2019). Further research on cognitive flexibility, impulsivity, and working memory is importnat for public health to better understand SUDs and determine appropriate interventions.
+Probabilistic reversal learning tasks measure how participants adapt to rewarded stimuli and update choices after the rewarded stimuli switch with the unrewarded stimuli. This task compares two experimental conditions — Substance Use Disorder (SUD) participants and controls. Research on individuals with SUDs shows less cognitive flexibility and deficits in working memory (Regier et al., 2024). Additionally, SUDs are correlated with higher impulsivity (Kozack et al., 2019). Further research on cognitive flexibility, impulsivity, and working memory is important for public health to better understand SUDs and determine appropriate interventions.
 
 ## Hypothesis
 
-Reaction times and choice patterns will vary across experimental conditions (`experimental_condition`), reflecting differences in how quickly participants adapt to reward feedback and reversals during `nonpractice` trials. Specifically, this project hypothesizes that individuals with SUDs will have smaller reaction times than control group on average.
+Reaction times and choice patterns will vary across experimental conditions (`experimental_condition`), reflecting differences in how quickly participants adapt to reward feedback and reversals during `nonpractice` trials. Specifically, this project hypothesizes that individuals with SUDs will have smaller reaction times than the control group on average.
 
 ## Task design
 
@@ -65,16 +65,16 @@ This script reads the saved csv file of all the participant data from the `nonpr
 
 # Results
 <img width="1920" height="1440" alt="mean_rt" src="https://github.com/user-attachments/assets/74c93970-be0e-4251-b652-869ec21d103e" />
-This figure is a boxplot that shows mean reaction time by condition plus or minus 1 standard deviation. It compares control group with SUD group. Average reaction time was similar across groups but data points occupy a wider range in the SUD group than control.
+This figure is a boxplot that shows mean reaction time by condition plus or minus 1 standard deviation. It compares control group with SUD group. Average reaction time was similar across groups but data points occupy a wider range in the SUD group than in the control.
 
 <img width="1920" height="1440" alt="historgram_rt" src="https://github.com/user-attachments/assets/677d7885-b12d-4bd6-9839-65cce5f797da" />
 
-This figure is a histogram that shows reaction time frequency by experimental condition. SUDs more frequently has shorter reaction times, with a few data points falling greater in reaction time than any in the cleaned control group dataset. Both distributions are right-skewed.
+This figure is a histogram that shows reaction time frequency by experimental condition. SUDs more frequently has shorter reaction times, with a few data points falling at greater in reaction times than any in the cleaned control group dataset. Both distributions are right-skewed.
 
 # References (APA)
 Kozak, K., Lucatch, A. M., Lowe, D. J. E., Balodis, I. M., MacKillop, J., & George, T. P. (2019). The neurobiology of impulsivity and substance use disorders: implications for treatment. Annals of the New York Academy of Sciences, 1451(1), 71–91. https://doi.org/10.1111/nyas.13977
 
-Regier, P. S., Macedo de Arruda, T. C., Sinko, L., Teitelman, A. M., & Childress, A. R. (2024). Factors associated with cognitive flexibility in people with opioid-use disorder: a pilot study. Frontiers in psychiatry, 15, 1505391. https://doi.org/10.3389/fpsyt.2024.1505391
+Regier, P. S., Macedo de Arruda, T. C., Sinko, L., Teitelman, A. M., & Childress, A. R. (2024). Factors associated with cognitive flexibility in people with opioid-use disorder: a pilot study. Frontiers in Psychiatry, 15, 1505391. https://doi.org/10.3389/fpsyt.2024.1505391
 
 
 
