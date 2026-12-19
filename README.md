@@ -38,7 +38,8 @@ python -m pip install -r requirements.txt
 ## How to Run the Task
 ```bash
 python run_prt_task.py
-Enter participant id, session number, and experime<img width="988" height="599" alt="Screenshot 2026-12-18 at 7 46 19 PM" src="https://github.com/user-attachments/assets/51364b0b-53fc-47fa-805b-4fcfdd07da5a" />
+Enter participant ID, session number, and experimental condition
+<img width="988" height="599" alt="Screenshot 2026-12-18 at 7 46 19 PM" src="https://github.com/user-attachments/assets/51364b0b-53fc-47fa-805b-4fcfdd07da5a" />
 ```
 ## Data Dictionary
 |Data | Columns|
