@@ -33,6 +33,12 @@ def append_trial(row_dict):
 
 
 DATA_DIR.mkdir(parents=True, exist_ok=True)
+if not CONDITIONS_FILE.exists():
+    default_conditions = pd.DataFrame({
+        "good_option":,          # 0 = BLUE, 1 = ORANGE
+        "p_reward": [P_REWARD, P_REWARD]
+    })
+    default_conditions.to_csv(CONDITIONS_FILE, index=False)
 
 COLUMNS = [
     "participant_id", "session_number", "experimental_condition",
