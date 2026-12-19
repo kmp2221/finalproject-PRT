@@ -50,10 +50,10 @@ Enter participant ID, session number, and experimental condition and press 'OK' 
 |`experimental_condition` | Condition label from the dialog (defaults to n/a).|
 |`block` | practice or nonpractice.|
 |`trial` | Zero-based trial index within the block.|
-|`good_option` | "Index of the rewarded option (0 = BLUE, 1 = ORANGE)."|
-|`choice` | "Participant choice (0 = BLUE, 1 = ORANGE)."|
-|`reward` | "1 if rewarded on the trial, otherwise 0."|
-|`correct` | "1 if choice == good_option, otherwise 0."|
+|`good_option` | Index of the rewarded option (0 = BLUE, 1 = ORANGE).|
+|`choice` | Participant choice (0 = BLUE, 1 = ORANGE).|
+|`reward` | 1 if rewarded on the trial, otherwise 0.|
+|`correct` | 1 if choice == good_option, otherwise 0.|
 |`rt` | Reaction time in seconds from stimulus onset to key press.|
 |`side_of_blue` | Index indicating which side (0 or 1) displayed BLUE.|
 |`iti`| Inter-trial interval duration in seconds.|
