@@ -40,21 +40,21 @@ python -m pip install -r requirements.txt
 python run_prt_task.py
 Enter participant id, session number, and experime<img width="988" height="599" alt="Screenshot 2026-12-18 at 7 46 19 PM" src="https://github.com/user-attachments/assets/51364b0b-53fc-47fa-805b-4fcfdd07da5a" />
 ```
-
-## Data Columns
-Column | Meaning
-`participant_id` | Participant code from the dialog (defaults to non).
-`session_number `| Session number from the dialog (defaults to 0).
-`experimental_condition` | Condition label from the dialog (defaults to n/a).
-`block` | practice or nonpractice.
-`trial` | Zero-based trial index within the block.
-`good_option` | "Index of the rewarded option (0 = BLUE, 1 = ORANGE)."
-`choice` | "Participant choice (0 = BLUE, 1 = ORANGE)."
-`reward` | "1 if rewarded on the trial, otherwise 0."
-`correct` | "1 if choice == good_option, otherwise 0."
-`rt` | Reaction time in seconds from stimulus onset to key press.
-`side_of_blue` | Index indicating which side (0 or 1) displayed BLUE.
-`iti`| Inter-trial interval duration in seconds.
+## Data Dictionary
+|Data | Columns|
+| --- | --- |
+|`participant_id` | Participant code from the dialog (defaults to non).|
+|`session_number `| Session number from the dialog (defaults to 0).|
+|`experimental_condition` | Condition label from the dialog (defaults to n/a).|
+|`block` | practice or nonpractice.|
+|`trial` | Zero-based trial index within the block.|
+|`good_option` | "Index of the rewarded option (0 = BLUE, 1 = ORANGE)."|
+|`choice` | "Participant choice (0 = BLUE, 1 = ORANGE)."|
+|`reward` | "1 if rewarded on the trial, otherwise 0."|
+|`correct` | "1 if choice == good_option, otherwise 0."|
+|`rt` | Reaction time in seconds from stimulus onset to key press.|
+|`side_of_blue` | Index indicating which side (0 or 1) displayed BLUE.|
+|`iti`| Inter-trial interval duration in seconds.|
 
 ## Analyze the data 
 After collecting multiple trials of data for each experimental condition run:
